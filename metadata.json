@@ -1,0 +1,8 @@
+{
+  "name": "Astral Riviera Pinball",
+  "description": "A glamorous 1960s sci-fi comic pinball arcade with authentic electromechanical solenoid, relay, and steel-bell audio, mechanical score reels, match feature, and global high scores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
